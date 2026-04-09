@@ -1,0 +1,12 @@
+image: node:18
+page:
+  stage:deploy
+  script:
+    - npm install -g serve
+    - npm run build
+    - mv dist public
+    artifacts:
+    paths:
+      - public
+    only:
+      - main
