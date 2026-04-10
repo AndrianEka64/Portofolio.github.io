@@ -13,7 +13,7 @@ const Contact = () => {
                             </p>
                         </div>
                         <div className="w-full h-45 rounded-2xl overflow-hidden border my-6 border-green-900/40">
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3735.1555778435386!2d116.30112988291077!3d-8.896021559390382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dcd078a4a8111ef%3A0x6a81a0589ae9fda3!2sMandalika%20Circuit%20Podium!5e1!3m2!1sid!2sid!4v1775620720170!5m2!1sid!2sid" className="w-full h-45" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3735.1555778435386!2d116.30112988291077!3d-8.896021559390382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dcd078a4a8111ef%3A0x6a81a0589ae9fda3!2sMandalika%20Circuit%20Podium!5e1!3m2!1sid!2sid!4v1775620720170!5m2!1sid!2sid" className="w-full h-45" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                         <div className="flex gap-3 mt-8 flex-wrap md:flex-nowrap">
                             {[

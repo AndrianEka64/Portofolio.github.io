@@ -1,1 +1,12 @@
 @import "tailwindcss";
+@keyframes marquee {
+  0% { transform: translateX(0%) }
+  100% { transform: translateX(-50%) }
+}
+.marquee {
+    width: max-content;
+    animation: marquee 60s linear infinite;
+}
+.marquee:hover{
+    animation-play-state: paused;
+}

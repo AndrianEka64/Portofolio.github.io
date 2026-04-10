@@ -8,10 +8,10 @@ const Hobby = () => {
         { title: "Movies", img: "Hobby/movie.jpg", detail: "Film favorit." },
     ];
     const pref = [
-        { title: "Marc Marquez", desc: "Idola" },
+        { title: "Marc Marquez", desc: "Pembalap Favorit" },
         { title: "Nasi Goreng", desc: "Makanan Favorit" },
-        { title: "tes", desc: "tes" },
-        { title: "Es Teh", desc: "Minuman Favorit" }
+        { title: "MLBB", desc: "Game Favorit" },
+        { title: "Rush 2014", desc: "Film Favorit" }
     ];
     const cardStyle = "rounded-3xl overflow-hidden relative border border-green-900/40 bg-white/5 backdrop-blur-xl transition duration-300 hover:scale-[1.05] hover:border-green-400 hover:shadow-[0_0_60px_rgba(34,197,94,0.4)] cursor-pointer";
     return (
